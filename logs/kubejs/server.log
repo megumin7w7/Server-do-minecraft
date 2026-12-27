@@ -1,0 +1,19 @@
+[06:19:40] [INIT] KubeJS 2101.7.2-build.368; MC 2101 NeoForge
+[06:19:40] [INIT] Loaded plugins:
+[06:19:40] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[06:19:40] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[06:19:40] [INIT] - com.jesz.createdieselgenerators.compat.kubejs.CDGKubeJSPlugin
+[06:19:40] [INIT] - com.tom.createores.kubejs.KubeJSExcavation
+[06:19:40] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbquests.kubejs.FTBQuestsKubeJSPlugin
+[06:19:40] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbchunks.kubejs.FTBChunksKubeJSPlugin
+[06:19:40] [INIT] - dev.ftb.mods.ftbxmodcompat.neoforge.ftbteams.kubejs.FTBTeamsKubeJSPlugin
+[06:19:40] [INIT] - fr.iglee42.createcasing.kubejs.EncasedKJSPlugin
+[06:19:40] [INIT] - com.oierbravo.mechanicals.compat.kubejs.MechanicalsJsPlugin
+[06:19:40] [INIT] - com.oierbravo.create_mechanical_extruder.compat.kubejs.KubeJSCreateMechanicalExtruderPlugin
+[06:19:40] [INIT] - dev.propulsionteam.propulsionsimulated.compat.kubejs.PropulsionKubeJSPlugin
+[06:19:40] [INIT] - dev.propulsionteam.propulsionsimulated.compat.kubejs.PropulsionKubeJSPlugin
+[06:19:40] [INIT] - com.glodblock.github.extendedae.xmod.kjs.KJSPlugin
+[06:19:40] [INFO] server_scripts:main.js#2: Hello, World! (Loaded server example script)
+[06:19:40] [INFO] Loaded script server_scripts:main.js in 0.001 s
+[06:19:40] [INFO] Loaded 1/1 KubeJS server scripts in 0.114 s with 0 errors and 0 warnings
+[06:21:35] [INFO] Server resource reload complete!
